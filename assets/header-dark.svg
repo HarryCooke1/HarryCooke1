@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Harry, maker of FPLify. A football pitch with eleven players and a passing line that ends at the captain.">
+  <rect x="1" y="1" width="1278" height="358" rx="20" fill="#10281C" stroke="#2F5C44" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" fill="#F0F8F3">
+    <text x="64" y="190" font-size="190" font-weight="700" letter-spacing="-5">Harry</text>
+    <text x="74" y="292" font-size="66" font-weight="500">Maker of FPLify</text>
+  </g>
+  <g fill="none" stroke="#4F8E6C" stroke-width="3">
+    <rect x="690" y="40" width="530" height="280"/>
+    <path d="M955 40V320M690 102H768V258H690M690 144H718V216H690M1220 102H1142V258H1220M1220 144H1192V216H1220"/>
+    <circle cx="955" cy="180" r="46"/>
+  </g>
+  <path d="M738 180L838 217L955 180L1088 92" fill="none" stroke="#F0F8F3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F0F8F3" stroke="#10281C" stroke-width="5">
+    <circle cx="738" cy="180" r="16"/>
+    <circle cx="838" cy="76" r="16"/>
+    <circle cx="838" cy="143" r="16"/>
+    <circle cx="838" cy="217" r="16"/>
+    <circle cx="838" cy="284" r="16"/>
+    <circle cx="955" cy="92" r="16"/>
+    <circle cx="955" cy="180" r="16"/>
+    <circle cx="955" cy="268" r="16"/>
+    <circle cx="1116" cy="180" r="16"/>
+    <circle cx="1088" cy="268" r="16"/>
+  </g>
+  <circle cx="1088" cy="92" r="30" fill="#FF9A6B" stroke="#10281C" stroke-width="6"/>
+  <path d="M1098 83A13 13 0 1 0 1098 101" fill="none" stroke="#10281C" stroke-width="6" stroke-linecap="round"/>
+</svg>
